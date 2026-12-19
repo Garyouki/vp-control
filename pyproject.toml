@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vp-control"
+version = "0.1.0"
+description = "Evidence-aware commit gates and offline verification portfolio selection"
+requires-python = ">=3.10"
+license = "MIT"
+readme = "README.md"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/Garyouki/vp-control"
+Paper = "https://arxiv.org/abs/2609.10969"
+
+[tool.setuptools]
+packages = ["vpcontrol"]
+
+[tool.setuptools.package-data]
+vpcontrol = ["py.typed"]
